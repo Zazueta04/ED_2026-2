@@ -4,9 +4,9 @@
             "name": "Win32",
             "includePath": [
                 "${workspaceFolder}/**",
-                "C:/Users/jzm20/OneDrive/Desktop/ED_2026-2-main/ED_2026-2-main/src/iostring",
-                "C:/Users/jzm20/OneDrive/Desktop/ED_2026-2-main/ED_2026-2-main/src/datastructures/lista",
-                "C:/Users/jzm20/OneDrive/Desktop/ED_2026-2-main/ED_2026-2-main/src/datastructures/nodo"
+                "${workspaceFolder}/../iostring",
+                "${workspaceFolder}/../datastructures/lista",
+                "${workspaceFolder}/../datastructures/nodo"
             ],
             "defines": [
                 "_DEBUG",
