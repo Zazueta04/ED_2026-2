@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/jzm20/OneDrive/Desktop/ED_2026-2-main/ED_2026-2-main/src/iostring",
+                "C:/Users/jzm20/OneDrive/Desktop/ED_2026-2-main/ED_2026-2-main/src/datastructures/lista",
+                "C:/Users/jzm20/OneDrive/Desktop/ED_2026-2-main/ED_2026-2-main/src/datastructures/nodo"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "compilerPath": "C:\\msys64\\mingw64\\bin\\gcc.exe",
+            "cStandard": "gnu23",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
